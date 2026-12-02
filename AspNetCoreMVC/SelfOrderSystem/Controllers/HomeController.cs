@@ -3,6 +3,7 @@ using SelfOrderSystem.Models;
 using System.Diagnostics;
 
 namespace SelfOrderSystem.Controllers {
+
     public class HomeController : Controller {
         private readonly ILogger<HomeController> _logger;
 
